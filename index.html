@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>English Project – My Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>English Project</h1>
+      <p class="subtitle">Safety Tips for using Public Computers</p>
+      <p class="author">Made by: Nikola Trajcheski • Class: II2</p>
+      <a href="#about" class="btn">Start Reading</a>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <a href="#about">About</a>
+    <a href="#summary">Summary</a>
+    <a href="#characters">Characters</a>
+    <a href="#themes">Themes</a>
+    <a href="#vocabulary">Vocabulary</a>
+    <a href="#reflection">My Opinion</a>
+  </nav>
+
+  <main class="container">
+    <section id="about">
+      <h2>About the Work</h2>
+      <p>
+        Here you write basic info: the title of the book, the author,
+        year of publication, genre, and maybe where and when the story happens.
+      </p>
+    </section>
+
+    <section id="summary">
+      <h2>Summary</h2>
+      <p>
+        Write your own summary of the story here. Try to use your own words,
+        in clear English. You can divide it into paragraphs (beginning, middle, end).
+      </p>
+    </section>
+
+    <section id="characters">
+      <h2>Main Characters</h2>
+      <ul>
+        <li><strong>Character 1</strong> – Short description, personality, role.</li>
+        <li><strong>Character 2</strong> – Short description, personality, role.</li>
+        <li><strong>Character 3</strong> – Short description, personality, role.</li>
+      </ul>
+    </section>
+
+    <section id="themes">
+      <h2>Themes & Messages</h2>
+      <p>
+        Explain the main ideas of the book: love, friendship, war, growing up,
+        freedom, etc. Write what you think the author is trying to say.
+      </p>
+    </section>
+
+    <section id="vocabulary">
+      <h2>New Words (Vocabulary)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Word</th>
+            <th>Meaning</th>
+            <th>Sentence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>example</td>
+            <td>a thing that shows what something is like</td>
+            <td>This sentence is an example of how to use the word.</td>
+          </tr>
+          <tr>
+            <td>another</td>
+            <td>one more; a different one</td>
+            <td>I read another book by the same author.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="reflection">
+      <h2>My Opinion</h2>
+      <p>
+        Here you write your personal reflection: Did you like it? Why or why not?
+        What part was your favorite? What did you learn from it?
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Name – English Project</p>
+  </footer>
+
+  <script>
+    // Automatically put the current year in the footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
